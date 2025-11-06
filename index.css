@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(72, 197, 130);
+    margin: 10px;
+    padding: 0;
+}
+
+/* This container arranges div1 and div2 horizontally */
+.main-container {
+    display: flex;
+    align-items: flex-start; /* aligns to top */
+    justify-content: center; /* centers horizontally */
+    gap: 40px; /* space between the two containers */
+    padding: 50px;
+}
+
+/* Styling for both div1 and div2 */
+.div1-container,
+.div2-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container-input,
+.availability-container,
+.reservation-container,
+.recent-reservation {
+    background-color: rgb(252, 247, 247);
+    width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(23, 28, 74, 0.1);
+    padding: 20px;
+}
+
+label, input {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    background-color: rgb(66, 88, 51);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}

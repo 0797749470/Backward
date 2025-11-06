@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FORM DATA</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="container-input">
+        <h1>Tricre8 2025 Design BOOTCAMP</h1>
+        <form method="post" action="#">
+            
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="Name" required>
+
+            <label for="number">Phone Number</label>
+            <input type="tel" id="number" name="number" placeholder="+254" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>-- Select Gender --</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+
+            <label for="institution">Campus/Institution</label>
+            <select id="institution" name="institution" required>
+                <option value="" disabled selected>-- Select Institution Type --</option>
+                <option value="University">University</option>
+                <option value="College">College</option>
+                <option value="High School">High School</option>
+            </select>
+
+            <label for="experience">Experience Level</label>
+            <select id="experience" name="experience" required>
+                <option value="" disabled selected>-- Select Level --</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <label for="device">Which Device Will You Use?</label>
+            <select id="device" name="device" required>
+                <option value="" disabled selected>-- Select Device --</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Tablet">Tablet</option>
+                <option value="Smartphone">Smartphone</option>
+            </select>
+
+            <label for="source">How Did You Hear About Us?</label>
+            <select id="source" name="source" required>
+                <option value="" disabled selected>-- Choose Option --</option>
+                <option value="Social Media">Social Media</option>
+                <option value="Friend">Friend</option>
+                <option value="Advertisement">Advertisement</option>
+            </select>
+
+            <label for="message">Any Message (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write something..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

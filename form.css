@@ -1,0 +1,73 @@
+/* Reset page styling */
+body {
+    background-color: rgb(180, 207, 224);
+    margin: 0;
+    margin-top: 100px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Main container */
+.container-input {
+    background-color: #ffffff;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 30px 25px;
+    text-align: left;
+}
+
+/* Heading */
+.container-input h1 {
+    text-align: center;
+    color: #1b3b5f;
+    margin-bottom: 25px;
+}
+
+/* Form controls */
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #333;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 5px;
+    font-size: 15px;
+    transition: border-color 0.2s ease-in-out;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1b3b5f;
+    outline: none;
+}
+
+/* Button styling */
+button {
+    width: 100%;
+    background-color: #1b3b5f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2a548a;
+}
